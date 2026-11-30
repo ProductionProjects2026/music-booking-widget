@@ -4,7 +4,7 @@ Frontend Engineer test task for **Agentplace**.
 
 ## Links
 - **Live Published Agent:** https://8ynvroi5avlv.run.agentplace.io/
-- **Live UI Demo (GitHub Pages):** _[ ссылкa после включения Pages, например https://lulik7.github.io/имя-репозитория/]_
+- **Live UI Demo (GitHub Pages):** https://productionprojects2026.github.io/music-booking-widget/
 
 ## What Was Built
 An interactive mobile-first booking and pricing card built with vanilla **HTML, CSS, and JavaScript**, embedded alongside the live Agentplace assistant widget.
