@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Studio — Interactive Booking Card</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-wrapper">
+      <div class="top-meta">
+        <span class="studio-label">Music Studio Assistant</span>
+        <span class="mode-pill">Generative UI Card</span>
+      </div>
+
+      <section class="booking-card" aria-label="Studio Lesson & Slot Selector">
+        <header class="card-header">
+          <div class="status-row">
+            <span class="status-dot"></span>
+            <span>Agent UI Element • Mobile Ready</span>
+          </div>
+          <h1 class="card-title">Piano & Studio Session</h1>
+          <p class="card-subtitle">Pick duration, package, and a time slot</p>
+        </header>
+
+        <div class="card-body">
+          <div class="block">
+            <span class="block-label">1. Session Duration</span>
+            <div class="two-col" id="durationGroup">
+              <button
+                type="button"
+                class="choice-btn active"
+                data-duration="45"
+                data-base="55"
+              >
+                <span class="choice-title">45 min</span>
+                <span class="choice-desc">Focused practice</span>
+              </button>
+              <button
+                type="button"
+                class="choice-btn"
+                data-duration="60"
+                data-base="70"
+              >
+                <span class="choice-title">60 min</span>
+                <span class="choice-desc">Full repertoire</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="block">
+            <span class="block-label">2. Plan & Pricing</span>
+            <div class="two-col" id="planGroup">
+              <button
+                type="button"
+                class="choice-btn active"
+                data-plan="single"
+                data-count="1"
+                data-discount="0"
+              >
+                <span class="choice-title">Single Lesson</span>
+                <span class="choice-desc">Flexible booking</span>
+              </button>
+              <button
+                type="button"
+                class="choice-btn"
+                data-plan="pack"
+                data-count="4"
+                data-discount="0.15"
+              >
+                <span class="badge-save">-15%</span>
+                <span class="choice-title">4-Lesson Pack</span>
+                <span class="choice-desc">Best value</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="block">
+            <span class="block-label">3. Available Time Slot</span>
+            <div class="three-col" id="slotsGroup">
+              <button
+                type="button"
+                class="slot-btn active"
+                data-slot="Tue, 17:00"
+              >
+                Tue 17:00
+              </button>
+              <button type="button" class="slot-btn" data-slot="Thu, 18:30">
+                Thu 18:30
+              </button>
+              <button type="button" class="slot-btn" data-slot="Sat, 11:00">
+                Sat 11:00
+              </button>
+            </div>
+          </div>
+
+          <div class="summary-panel">
+            <div>
+              <div class="summary-main" id="summaryText">1 × 45 min lesson</div>
+              <div class="summary-sub" id="savingsText">
+                Standard single-lesson rate
+              </div>
+            </div>
+            <div class="total-price" id="totalPrice">$55</div>
+          </div>
+
+          <button type="button" class="submit-btn" id="confirmBtn">
+            Reserve This Slot
+          </button>
+
+          <div
+            class="result-box"
+            id="resultBox"
+            role="status"
+            aria-live="polite"
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+
+    <script
+      src="https://agentplace.io/admin/embed/v1.js"
+      data-agent-url="https://8ynvroi5avlv.run.agentplace.io/"
+      data-controls="input"
+      async
+    ></script>
+  </body>
+</html>
